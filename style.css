@@ -876,3 +876,54 @@ footer div {
         gap: 12px;
     }
 }
+
+/* Rechtliche Unterseiten */
+
+.legal-page {
+    max-width: 1000px;
+    margin: 70px auto;
+    padding: 50px;
+    background: #ffffff;
+    border: 1px solid #e5eee7;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(20, 70, 40, 0.06);
+}
+
+.legal-page h1 {
+    color: #176b3a;
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+.legal-page h2 {
+    color: #176b3a;
+    font-size: 22px;
+    margin-top: 35px;
+    margin-bottom: 12px;
+}
+
+.legal-page p {
+    color: #4b5b50;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.legal-page a {
+    color: #198044;
+    text-decoration: underline;
+}
+
+.legal-page a:hover {
+    color: #10552d;
+}
+
+@media (max-width: 700px) {
+    .legal-page {
+        margin: 30px 16px;
+        padding: 25px;
+    }
+
+    .legal-page h1 {
+        font-size: 30px;
+    }
+}
